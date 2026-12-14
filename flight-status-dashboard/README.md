@@ -4,7 +4,7 @@
 
 ![Flight Status Dashboard](../dashboard.png)
 
-📥 **[Download the Power BI report (.pbix)](PASTE-YOUR-GOOGLE-DRIVE-LINK-HERE)**  ·  📊 **[Dataset on Kaggle](https://www.kaggle.com/datasets/usdot/flight-delays)**
+📥 **[Download the Power BI report (.pbix)](https://drive.google.com/drive/folders/1dVSr5c9mHcvJEKpbJtVykAoWU3DIEFdN?usp=sharing)**  ·  📊 **[Dataset on Kaggle](https://www.kaggle.com/datasets/usdot/flight-delays)**
 
 ---
 
