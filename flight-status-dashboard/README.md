@@ -2,7 +2,7 @@
 
 > An interactive Power BI dashboard that turns **1.9 million  flight records** into clear answers about delays, cancellations, and airline and airport performance.
 
-![Flight Status Dashboard](../dashboard.png)
+![Flight Status Dashboard](dashboard.png)
 
 📥 **[Download the Power BI report (.pbix)](https://drive.google.com/drive/folders/1dVSr5c9mHcvJEKpbJtVykAoWU3DIEFdN?usp=sharing)**  ·  📊 **[Dataset on Kaggle](https://www.kaggle.com/datasets/usdot/flight-delays)**
 
