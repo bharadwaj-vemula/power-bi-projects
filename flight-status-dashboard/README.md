@@ -116,4 +116,4 @@ On-Time % = 1 - [Delay %] - [Cancellation %]
 ## 👤 Author
 
 **Bharadwaj Vemula**
-[LinkedIn](PASTE-YOUR-LINKEDIN-LINK-HERE) · [GitHub](https://github.com/bharadwaj-vemula)
+[LinkedIn](https://linkedin.com/in/bharadwajvemula) · [GitHub](https://github.com/bharadwaj-vemula)
